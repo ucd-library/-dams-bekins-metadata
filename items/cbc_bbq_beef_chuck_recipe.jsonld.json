@@ -1,0 +1,44 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:CreativeWork",
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:associatedMedia": {
+    "@id": "@base:/media/cbc_bbq_beef_chuck_recipe.pdf"
+  },
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/1753031"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/829701"
+    }
+  ],
+  "schema:creator": "California Beef Council",
+  "schema:datePublished": "1958-1962 circa",
+  "schema:description": "This photograph and accompanying recipe for barbecued beef chuck were used for promotional purposes for the California Beef Council. Over the course of her career in the beef industry, Joan Linn collaborated with food editors to develop recipes.",
+  "schema:identifier": [
+    "ark:/87293/d3697080n",
+    "D-809"
+  ],
+  "schema:image": {
+    "@id": "@base:/media/images/image_01.jpg"
+  },
+  "schema:license": {
+    "@id": "http://rightsstatements.org/vocab/InC-NC/1.0/"
+  },
+  "schema:name": "Barbecued Beef Chuck Recipe",
+  "schema:material": "",
+  "schema:publisher": "UC Davis Library, Archives and Special Collections"
+}

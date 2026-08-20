@@ -1,0 +1,47 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:CreativeWork",
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:associatedMedia": {
+    "@id": "@base:/media/cbc_beef_guide_1961.pdf"
+  },
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/829701"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/829591"
+    }
+  ],
+  "schema:creator": "California Beef Council",
+  "schema:datePublished": {
+    "@type": "http://www.w3.org/2001/XMLSchema#gYear",
+    "@value": "1961"
+  },
+  "schema:description": "This poster from the California Beef Council features a two-year calendar on the front, accompanied by a diagram of the various cuts of beef. The cuts are color-coded (in red and black) to correspond with daily recipes on the calendar. Steak cuts such as sirloin and porterhouse are marked in red for weekends, while larger roasts, such as chuck and brisket, are typically designated for weekdays.",
+  "schema:identifier": [
+    "ark:/87293/d3nc5sp6d",
+    "D-809"
+  ],
+  "schema:image": {
+    "@id": "@base:/media/images/back.jpg"
+  },
+  "schema:license": {
+    "@id": "http://rightsstatements.org/vocab/InC-NC/1.0/"
+  },
+  "schema:name": "Beef Guide for Western Living",
+  "schema:material": "",
+  "schema:publisher": "UC Davis Library, Archives and Special Collections"
+}

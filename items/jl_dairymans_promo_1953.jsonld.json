@@ -1,0 +1,44 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:CreativeWork",
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:associatedMedia": {
+    "@id": "@base:/media/images"
+  },
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/930901"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/1178033"
+    }
+  ],
+  "schema:creator": "Ice Cream Manufacturers Association of Hawaii",
+  "schema:datePublished": "1953-1954 circa",
+  "schema:description": "This advertisement for “National Cherry Vanilla Ice Cream Month” from the Ice Cream Manufacturers' Association of Hawaii features Joan Linn Bekins (right) alongside an unidentified model (left).",
+  "schema:identifier": [
+    "ark:/87293/d3v11vw6t",
+    "D-809"
+  ],
+  "schema:image": {
+    "@id": "@base:/media/images/image.jpg"
+  },
+  "schema:license": {
+    "@id": "http://rightsstatements.org/vocab/InC-NC/1.0/"
+  },
+  "schema:name": "Joan Linn Bekins in \"National Cherry Vanilla Ice Cream Month\" advertisement",
+  "schema:material": "",
+  "schema:publisher": "UC Davis Library, Archives and Special Collections"
+}

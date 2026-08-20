@@ -1,0 +1,21 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:ImageObject",
+    "schema:MediaObject",
+    "schema:CreativeWork"
+  ],
+  "schema:alternativeHeadline": "Front page of the January 1965 Western Iceberg Lettuce Produce Profits Report, with New Year's greetings and a featured retail display using lettuce and Best Foods products.",
+  "schema:position": "001",
+  "ebucore:filename": "front.jpg",
+  "ebucore:hasMimeType": "image/jpeg"
+}

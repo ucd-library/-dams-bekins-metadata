@@ -1,0 +1,47 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:CreativeWork",
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:associatedMedia": {
+    "@id": "@base:/media/cbc_roundup_1959_03.pdf"
+  },
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/829591"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/829701"
+    }
+  ],
+  "schema:creator": "California Beef Council",
+  "schema:datePublished": {
+    "@type": "http://www.w3.org/2001/XMLSchema#gYearMonth",
+    "@value": "1959-03"
+  },
+  "schema:description": "This newsletter from the California Beef Council which discusses the Leslie Salt Company tie-in \"Beef-o-rama\" promotion in supermarkets, a summer barbecue marketing campaign featuring chuck wagon demonstrations, point-of-sale advertising displays and recipes, variety meat promotion, and reports on industry events such as the Cattlemen\u2019s Convention and CBC exhibit activities.",
+  "schema:identifier": [
+    "ark:/87293/d3jm23s2w",
+    "D-809"
+  ],
+  "schema:image": {
+    "@id": "@base:/media/images/back.jpg"
+  },
+  "schema:license": {
+    "@id": "http://rightsstatements.org/vocab/InC-NC/1.0/"
+  },
+  "schema:name": "Round Up, Volume 1 - Number 1",
+  "schema:material": "",
+  "schema:publisher": "UC Davis Library, Archives and Special Collections"
+}

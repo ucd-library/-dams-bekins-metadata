@@ -1,0 +1,44 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:CreativeWork",
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:associatedMedia": {
+    "@id": "@base:/media/images"
+  },
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/1013302"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/829591"
+    }
+  ],
+  "schema:creator": "Hawaii Meat Company",
+  "schema:datePublished": "1953-1957 circa",
+  "schema:description": "This photograph depicts a Hawaii Meat Company refrigerated truck with the slogan \"If you've got a beef coming, make it Maile!,\" a marketing phrase coined by Joan Linn. During her time as a public relations representative for the Hawaii Meat Company, Joan spearheaded the company’s rebranding by overhauling its visual identity, which included trucks, uniforms, and marketing materials.",
+  "schema:identifier": [
+    "ark:/87293/d3cz32g17",
+    "D-809"
+  ],
+  "schema:image": {
+    "@id": "@base:/media/images/image.jpg"
+  },
+  "schema:license": {
+    "@id": "http://rightsstatements.org/vocab/InC-NC/1.0/"
+  },
+  "schema:name": "Hawaii Meat Company trucks",
+  "schema:material": "",
+  "schema:publisher": "UC Davis Library, Archives and Special Collections"
+}

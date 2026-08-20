@@ -1,0 +1,47 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:CreativeWork",
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:associatedMedia": {
+    "@id": "@base:/media/images"
+  },
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/1178033"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/829701"
+    }
+  ],
+  "schema:creator": "California Beef Council",
+  "schema:datePublished": {
+    "@type": "http://www.w3.org/2001/XMLSchema#gYear",
+    "@value": "1958"
+  },
+  "schema:description": "This photograph documents various members of California's Cow Belles, a women's auxiliary organization of the Cattlemen's Association. Posing for a photoshoot for their upcoming exhibit at the California State Fair include (standing from left to right) Walt Rodman of the California Beef Council, Cora Klotz, Helen Reamer, Minnie Gutridge, (seated from left to right) Edna Smith, and Jane Lataillade. During Joan Linn's career with the California Beef Council, she coordinated various events, programs, and meetings on behalf of various Cow Belle organizations in California.",
+  "schema:identifier": [
+    "ark:/87293/d31j97j74",
+    "D-809"
+  ],
+  "schema:image": {
+    "@id": "@base:/media/images/image.jpeg"
+  },
+  "schema:license": {
+    "@id": "http://rightsstatements.org/vocab/InC-NC/1.0/"
+  },
+  "schema:name": "California's Cow Belles",
+  "schema:material": "",
+  "schema:publisher": "UC Davis Library, Archives and Special Collections"
+}

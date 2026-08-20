@@ -1,0 +1,21 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:ImageObject",
+    "schema:MediaObject",
+    "schema:CreativeWork"
+  ],
+  "schema:alternativeHeadline": "Page 2 of the USDA letter from Theodore Kennard, noting that Bekins's accomplishments were shared with the Food Trades Branch and inviting future contact.",
+  "schema:position": "002",
+  "ebucore:filename": "page_02.jpg",
+  "ebucore:hasMimeType": "image/jpeg"
+}

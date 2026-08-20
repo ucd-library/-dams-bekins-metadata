@@ -1,0 +1,41 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:CreativeWork",
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:associatedMedia": {
+    "@id": "@base:/media/jl_original_press_release.pdf"
+  },
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/829701"
+    }
+  ],
+  "schema:creator": "Bekins, Joan Linn, 1930-",
+  "schema:datePublished": "1953-1957 circa",
+  "schema:description": "This press release written by Joan Linn describes the history and development of cattle ranching in Hawaii. Topics within the press release include the introduction of cattle to the islands, the growth of ranching operations such as Parker Ranch, and the influence of Mexican vaqueros on the paniol.o tradition. It details ranching practices including breeding, pasture management, and the raising of calves to market age, as well as transportation methods from ranches to Honolulu markets. The document also describes beef production processes such as slaughtering, inspection, and aging, and includes references to consumer preferences for island-grown beef and the environmental factors contributing to its quality.",
+  "schema:identifier": [
+    "ark:/87293/d38912191",
+    "D-809"
+  ],
+  "schema:image": {
+    "@id": "@base:/media/images/page_01.jpg"
+  },
+  "schema:license": {
+    "@id": "http://rightsstatements.org/vocab/InC-NC/1.0/"
+  },
+  "schema:name": "Hawaii's Cattle Industry by Joan Linn",
+  "schema:material": "",
+  "schema:publisher": "UC Davis Library, Archives and Special Collections"
+}

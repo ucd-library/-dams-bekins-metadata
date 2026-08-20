@@ -1,0 +1,47 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:CreativeWork",
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:associatedMedia": {
+    "@id": "@base:/media/images"
+  },
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/996841"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/1178033"
+    }
+  ],
+  "schema:creator": "Bekins, Joan Linn, 1930-",
+  "schema:datePublished": {
+    "@type": "http://www.w3.org/2001/XMLSchema#gYearMonth",
+    "@value": "1964-11"
+  },
+  "schema:description": "This letter from Joan Linn Bekins serves as a resignation announcement from the Western Iceberg Lettuce, Inc., to devote her time as a housewife. In the letter, Bekins explains he intended to continue in the industry as a public relations consultant and author a cookbook.",
+  "schema:identifier": [
+    "ark:/87293/d3gm8201b",
+    "D-809"
+  ],
+  "schema:image": {
+    "@id": "@base:/media/images/image.jpg"
+  },
+  "schema:license": {
+    "@id": "http://rightsstatements.org/vocab/InC-NC/1.0/"
+  },
+  "schema:name": "Letter from Joan Linn Bekins announcing her retirement",
+  "schema:material": "",
+  "schema:publisher": "UC Davis Library, Archives and Special Collections"
+}

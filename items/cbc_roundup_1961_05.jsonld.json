@@ -1,0 +1,47 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:CreativeWork",
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:associatedMedia": {
+    "@id": "@base:/media/cbc_roundup_1961_05.pdf"
+  },
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/829591"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/829701"
+    }
+  ],
+  "schema:creator": "California Beef Council",
+  "schema:datePublished": {
+    "@type": "http://www.w3.org/2001/XMLSchema#gYearMonth",
+    "@value": "1961-05"
+  },
+  "schema:description": "This newsletter from the California Beef Council details the \u201cBeef-O-Rama\u201d Western-style retail promotion, including point-of-sale banner kits featuring specific beef dishes, supermarket marketing distribution, and collaboration with Leslie Salt Company. Additionally, this issue discusses planned in-store promotions with Folger\u2019s Coffee and Kikkoman, convention activities with butchers\u2019 associations, merchandising materials for retailers, and outreach initiatives supporting consumer education and beef sales.",
+  "schema:identifier": [
+    "ark:/87293/d3dv1cz84",
+    "D-809"
+  ],
+  "schema:image": {
+    "@id": "@base:/media/images/back.jpg"
+  },
+  "schema:license": {
+    "@id": "http://rightsstatements.org/vocab/InC-NC/1.0/"
+  },
+  "schema:name": "Round Up, Volume 2 - Number 2",
+  "schema:material": "",
+  "schema:publisher": "UC Davis Library, Archives and Special Collections"
+}

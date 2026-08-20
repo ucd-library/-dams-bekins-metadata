@@ -1,0 +1,44 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:CreativeWork",
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:associatedMedia": {
+    "@id": "@base:/media/jl_curran_letter_1965_09.pdf"
+  },
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/829701"
+    }
+  ],
+  "schema:creator": "Bekins, Joan Linn, 1930-",
+  "schema:datePublished": {
+    "@type": "http://www.w3.org/2001/XMLSchema#gYearMonthDay",
+    "@value": "1965-09-01"
+  },
+  "schema:description": "This correspondence from Joan Linn Bekins to J. F. Curran discusses the return and distribution of promotional wire racks, restaurant contacts and sampling efforts for Best Foods dressings, advertising support, product availability, and potential retail locations in the San Francisco area.",
+  "schema:identifier": [
+    "ark:/87293/d30k26n5g",
+    "D-809"
+  ],
+  "schema:image": {
+    "@id": "@base:/media/images/page_01.jpg"
+  },
+  "schema:license": {
+    "@id": "http://rightsstatements.org/vocab/InC-NC/1.0/"
+  },
+  "schema:name": "Letter from Joan Linn Bekins to J. F. Curran regarding promotional materials and restaurant outreach",
+  "schema:material": "",
+  "schema:publisher": "UC Davis Library, Archives and Special Collections"
+}

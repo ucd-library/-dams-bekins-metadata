@@ -1,0 +1,47 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:CreativeWork",
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:associatedMedia": {
+    "@id": "@base:/media/cbc_40th_dinner_1994_04.pdf"
+  },
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/1753031"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/829701"
+    }
+  ],
+  "schema:creator": "California Beef Council",
+  "schema:datePublished": {
+    "@type": "http://www.w3.org/2001/XMLSchema#gYearMonthDay",
+    "@value": "1994-04"
+  },
+  "schema:description": "This document contains draft speeches from the California Beef Council (CBC) 40th Anniversary dinner. Within the speech notes contains the speech that honors Joan Linn's career with the CBC, and her roles in the beef industry. Topics include Joan's position as the CBC's first Director of Public Relations, her previous roles in Hawaii and San Francisco's Cow Palace, and her career in the beef industry.",
+  "schema:identifier": [
+    "ark:/87293/d32j68f6w",
+    "D-809"
+  ],
+  "schema:image": {
+    "@id": "@base:/media/images/image_01.jpg"
+  },
+  "schema:license": {
+    "@id": "http://rightsstatements.org/vocab/InC-NC/1.0/"
+  },
+  "schema:name": "California Beef Council (CBC) 40th Anniversary dinner speech notes",
+  "schema:material": "",
+  "schema:publisher": "UC Davis Library, Archives and Special Collections"
+}

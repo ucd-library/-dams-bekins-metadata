@@ -1,0 +1,41 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:CreativeWork",
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:associatedMedia": {
+    "@id": "@base:/media/images"
+  },
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/1013271"
+    }
+  ],
+  "schema:creator": "Hawaii Meat Company",
+  "schema:datePublished": "1953-1957 circa",
+  "schema:description": "This set of business stationery from Hawaii Meat Company includes letterhead, envelopes, and a business card. These stationary items include the revised logo and branding developed by Joan Linn during her time as Hawaii Meat Company's public relations representative.",
+  "schema:identifier": [
+    "ark:/87293/d3r786025",
+    "D-809"
+  ],
+  "schema:image": {
+    "@id": "@base:/media/images/image.jpg"
+  },
+  "schema:license": {
+    "@id": "http://rightsstatements.org/vocab/InC-NC/1.0/"
+  },
+  "schema:name": "Hawaii Meat Company letterheads and business cards",
+  "schema:material": "",
+  "schema:publisher": "UC Davis Library, Archives and Special Collections"
+}

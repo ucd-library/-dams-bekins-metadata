@@ -1,0 +1,47 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:CreativeWork",
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:associatedMedia": {
+    "@id": "@base:/media/kennard_usda_letter_1964_11.pdf"
+  },
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/996841"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/1178033"
+    }
+  ],
+  "schema:creator": "United States. Department of Agriculture",
+  "schema:datePublished": {
+    "@type": "http://www.w3.org/2001/XMLSchema#gYearMonthDay",
+    "@value": "1964-11-25"
+  },
+  "schema:description": "This letter, from Theodore G. Kennard, an Area Food Trades Officer with the U.S. Department of Agriculture to Joan Linn Bekins, congratulates Joan Linn Bekins on her resignation from Western Iceberg Lettuce, Inc. and acknowledging her contributions to produce promotion. The correspondence highlights her role in establishing the \u201cMay Is Salad Month\u201d campaign and expresses interest in her continued involvement in food industry activities.",
+  "schema:identifier": [
+    "ark:/87293/d3zp3w98t",
+    "D-809"
+  ],
+  "schema:image": {
+    "@id": "@base:/media/images/page_01.jpg"
+  },
+  "schema:license": {
+    "@id": "http://rightsstatements.org/vocab/InC-NC/1.0/"
+  },
+  "schema:name": "Letter from United States Department of Agriculture to Joan Linn Bekins",
+  "schema:material": "",
+  "schema:publisher": "UC Davis Library, Archives and Special Collections"
+}

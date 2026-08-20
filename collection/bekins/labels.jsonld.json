@@ -1,0 +1,60 @@
+[
+  {
+    "@id": "",
+    "@context": {
+      "ucdlib": "http://digital.ucdavis.edu/schema#"
+    },
+    "@type": [
+      "ucdlib:LabelService",
+      "ucdlib:Service"
+    ]
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/1013302",
+    "http://schema.org/name": "Meat industry and trade--Marketing"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/829591",
+    "http://schema.org/name": "Beef--Marketing"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/829701",
+    "http://schema.org/name": "Beef Industry"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/1013323",
+    "http://schema.org/name": "Meat inspection"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/1756684",
+    "http://schema.org/name": "Hawaiian cooking"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/1178033",
+    "http://schema.org/name": "Women in the food industry"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/1753031",
+    "http://schema.org/name": "Cooking (Beef)"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/1013271",
+    "http://schema.org/name": "Meat industry and trade"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/817878",
+    "http://schema.org/name": "Fund raising"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/930901",
+    "http://schema.org/name": "Food industry and trade--Marketing"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/959173",
+    "http://schema.org/name": "Home Economics"
+  },
+  {
+    "@id": "http://id.worldcat.org/fast/996841",
+    "http://schema.org/name": "Lettuce Industry"
+  }
+]

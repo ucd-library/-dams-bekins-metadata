@@ -1,0 +1,21 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:ImageObject",
+    "schema:MediaObject",
+    "schema:CreativeWork"
+  ],
+  "schema:alternativeHeadline": "Second scan of page 1 of Joan Linn's April 1, 1963 activity report, outlining banners, recipe pads, and a Kraft tie-in for stuffed hearts of iceberg lettuce.",
+  "schema:position": "002",
+  "ebucore:filename": "page_01.jpg",
+  "ebucore:hasMimeType": "image/jpeg"
+}

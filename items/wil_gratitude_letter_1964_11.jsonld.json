@@ -1,0 +1,47 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:CreativeWork",
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:associatedMedia": {
+    "@id": "@base:/media/wil_gratitude_letter_1964_11.pdf"
+  },
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/996841"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/1178033"
+    }
+  ],
+  "schema:creator": "Garin, William O.",
+  "schema:datePublished": {
+    "@type": "http://www.w3.org/2001/XMLSchema#gYearMonthDay",
+    "@value": "1964-11-01"
+  },
+  "schema:description": "This letter from Western Iceberg Lettuce, Inc. (WIL) board chairman William O. Garin announces Joan Linn Bekins's retirement and commended her work as Public Relations Director, highlighting her leadership in national publicity campaigns, merchandising programs, and cooperative promotions with major food companies. The letter emphasizes her role in directing agency work, developing industry partnerships, and expanding retailer-focused initiatives such as the Produce Profits Report. Specific achievements include organizing the \u201cMay is Salad Month\u201d campaign with Best Foods/Hellmann\u2019s and Mazola, securing approximately $500,000 in promotional support, and establishing national tie-in promotions with companies including Kraft Foods and General Foods.",
+  "schema:identifier": [
+    "ark:/87293/d3bv7b582",
+    "D-809"
+  ],
+  "schema:image": {
+    "@id": "@base:/media/images/page_01.jpg"
+  },
+  "schema:license": {
+    "@id": "http://rightsstatements.org/vocab/InC-NC/1.0/"
+  },
+  "schema:name": "Letter of commendation for Joan Linn Bekins's retirement",
+  "schema:material": "",
+  "schema:publisher": "UC Davis Library, Archives and Special Collections"
+}

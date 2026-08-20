@@ -1,0 +1,47 @@
+{
+  "@context": {
+    "ldp": "http://www.w3.org/ns/ldp#",
+    "schema": "http://schema.org/",
+    "fedora": "http://fedora.info/definitions/v4/repository#",
+    "webac": "http://fedora.info/definitions/v4/webac#",
+    "acl": "http://www.w3.org/ns/auth/acl#",
+    "ucdlib": "http://digital.ucdavis.edu/schema#",
+    "ebucore": "http://www.ebu.ch/metadata/ontologies/ebucore/ebucore#"
+  },
+  "@id": "",
+  "@type": [
+    "schema:CreativeWork",
+    "schema:ImageObject",
+    "http://fedora.info/definitions/v4/repository#ArchivalGroup"
+  ],
+  "schema:associatedMedia": {
+    "@id": "@base:/media/jl_activity_report_1963_03_01.pdf"
+  },
+  "schema:about": [
+    {
+      "@id": "http://id.worldcat.org/fast/996841"
+    },
+    {
+      "@id": "http://id.worldcat.org/fast/930901"
+    }
+  ],
+  "schema:creator": "Bekins, Joan Linn, 1930-",
+  "schema:datePublished": {
+    "@type": "http://www.w3.org/2001/XMLSchema#gYearMonthDay",
+    "@value": "1963-03-01"
+  },
+  "schema:description": "This correspondence from Joan Linn Bekins to the Directors of Western Iceberg Lettuce, Inc. summarizes publicity, media outreach, and cooperative marketing efforts promoting iceberg lettuce, including newspaper and wire service placements, airline and food service promotions, and partnerships with industry organizations and food companies. Notable topics include Chinese New Year publicity featuring \u201cMiss Chinatown,\u201d Associated Press and United Press International coverage, TWA in-flight menu promotions and media appearances, collaborations with organizations such as Sunkist, Calavo Growers, Dow Chemical, and Safeway, and field visits, conventions, and photographic campaigns documenting lettuce production and use.",
+  "schema:identifier": [
+    "ark:/87293/d3mc8rs5p",
+    "D-809"
+  ],
+  "schema:image": {
+    "@id": "@base:/media/images/page_01.jpg"
+  },
+  "schema:license": {
+    "@id": "http://rightsstatements.org/vocab/InC-NC/1.0/"
+  },
+  "schema:name": "Letter from Joan Linn to Directors of Western Iceberg Lettuce regarding January and February 1963 updates",
+  "schema:material": "",
+  "schema:publisher": "UC Davis Library, Archives and Special Collections"
+}
