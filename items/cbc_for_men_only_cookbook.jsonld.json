@@ -33,7 +33,7 @@
     "D-809"
   ],
   "schema:image": {
-    "@id": "@base:/media/images/back.jpeg"
+    "@id": "@base:/media/images/cover.jpeg"
   },
   "schema:license": {
     "@id": "http://rightsstatements.org/vocab/InC-NC/1.0/"
